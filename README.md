@@ -1,5 +1,7 @@
 # OpenClaw Skill Setup and Troubleshooting
 
+> **Interactive Guide:** [View the full visual guide with step-by-step instructions](https://openclaw-skill-guide.manus.space)
+
 A [Manus](https://manus.im) skill that automates the setup and troubleshooting of [ClawHub](https://clawhub.com) skills on [OpenClaw](https://openclaw.ai) instances running on Linux (systemd).
 
 ## The Problem
